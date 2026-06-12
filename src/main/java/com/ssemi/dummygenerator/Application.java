@@ -21,7 +21,7 @@ public class Application implements CommandLineRunner {
         this.inputStream = System.in;
     }
 
-    void setInputStream(InputStream inputStream) {
+    public void setInputStream(InputStream inputStream) {
         this.inputStream = inputStream;
     }
 
